@@ -1,0 +1,37 @@
+component,role,x_m,y_m,z_m,color_hex,file
+BusBody,chassis,0.0,0.0,0.0,#E7ECEE,parts/BusBody.step
+ChassisFrame,fixed visual,0.0,0.0,0.0,#374151,parts/ChassisFrame.step
+Glazing,fixed visual,0.0,0.0,0.0,#214555,parts/Glazing.step
+PassengerDoors,fixed visual,0.0,0.0,0.0,#397487,parts/PassengerDoors.step
+BodyTrim,fixed visual,0.0,0.0,0.0,#138C89,parts/BodyTrim.step
+FrontLights,fixed visual,0.0,0.0,0.0,#D9F5FC,parts/FrontLights.step
+RearLights,fixed visual,0.0,0.0,0.0,#C53C45,parts/RearLights.step
+RoofHVAC,fixed visual,-1.1,0.0,3.235,#A8B9BF,parts/RoofHVAC.step
+BatteryPack,fixed visual,0.0,0.0,0.58,#287F77,parts/BatteryPack.step
+DriveMotor,fixed visual,-3.7,0.0,0.52,#457BA9,parts/DriveMotor.step
+RearDifferential,reference only,-3.0,0.0,0.5,#697786,parts/RearDifferential.step
+FrontAxleReference,reference only,3.0,0.0,0.5,#697786,parts/FrontAxleReference.step
+Wheel_FL,wheel,3.0,1.1,0.5,#30383D,parts/Wheel_FL.step
+Carrier_FL,suspension slider,3.0,1.1,0.5,#778793,parts/Carrier_FL.step
+Knuckle_FL,steering,3.0,1.1,0.5,#D6A54A,parts/Knuckle_FL.step
+DamperBody_FL,reference only,3.0,0.67,1.19,#4C5762,parts/DamperBody_FL.step
+DamperRod_FL,reference only,3.0,0.67,0.61,#A3B6C5,parts/DamperRod_FL.step
+Bellows_FL,reference only,3.0,0.67,0.69,#414951,parts/Bellows_FL.step
+Wheel_FR,wheel,3.0,-1.1,0.5,#30383D,parts/Wheel_FR.step
+Carrier_FR,suspension slider,3.0,-1.1,0.5,#778793,parts/Carrier_FR.step
+Knuckle_FR,steering,3.0,-1.1,0.5,#D6A54A,parts/Knuckle_FR.step
+DamperBody_FR,reference only,3.0,-0.67,1.19,#4C5762,parts/DamperBody_FR.step
+DamperRod_FR,reference only,3.0,-0.67,0.61,#A3B6C5,parts/DamperRod_FR.step
+Bellows_FR,reference only,3.0,-0.67,0.69,#414951,parts/Bellows_FR.step
+Wheel_RL,wheel,-3.0,1.1,0.5,#30383D,parts/Wheel_RL.step
+Carrier_RL,suspension slider,-3.0,1.1,0.5,#778793,parts/Carrier_RL.step
+DamperBody_RL,reference only,-3.0,0.67,1.19,#4C5762,parts/DamperBody_RL.step
+DamperRod_RL,reference only,-3.0,0.67,0.61,#A3B6C5,parts/DamperRod_RL.step
+Bellows_RL,reference only,-3.0,0.67,0.69,#414951,parts/Bellows_RL.step
+HalfShaft_RL,reference only,-3.0,0.78,0.5,#909DA6,parts/HalfShaft_RL.step
+Wheel_RR,wheel,-3.0,-1.1,0.5,#30383D,parts/Wheel_RR.step
+Carrier_RR,suspension slider,-3.0,-1.1,0.5,#778793,parts/Carrier_RR.step
+DamperBody_RR,reference only,-3.0,-0.67,1.19,#4C5762,parts/DamperBody_RR.step
+DamperRod_RR,reference only,-3.0,-0.67,0.61,#A3B6C5,parts/DamperRod_RR.step
+Bellows_RR,reference only,-3.0,-0.67,0.69,#414951,parts/Bellows_RR.step
+HalfShaft_RR,reference only,-3.0,-0.78,0.5,#909DA6,parts/HalfShaft_RR.step

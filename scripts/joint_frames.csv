@@ -1,0 +1,11 @@
+joint,type,parent,child,parent_frame_x_m,parent_frame_y_m,parent_frame_z_m,child_frame_x_m,child_frame_y_m,child_frame_z_m,axis_x,axis_y,axis_z,note
+Suspension_FL,Prismatic,BusBody,Carrier_FL,3,1.1,0.5,0,0,0,0,0,1,Vertical travel about nominal pose; add spring/damper law later
+Steering_FL,Revolute,Carrier_FL,Knuckle_FL,0,-0.24,0,0,-0.24,0,0,0,1,Inboard simplified vertical steering pivot
+Spin_FL,Revolute,Knuckle_FL,Wheel_FL,0,0,0,0,0,0,0,1,0,Wheel hub axis; positive rotation about +Y
+Suspension_FR,Prismatic,BusBody,Carrier_FR,3,-1.1,0.5,0,0,0,0,0,1,Vertical travel about nominal pose; add spring/damper law later
+Steering_FR,Revolute,Carrier_FR,Knuckle_FR,0,0.24,0,0,0.24,0,0,0,1,Inboard simplified vertical steering pivot
+Spin_FR,Revolute,Knuckle_FR,Wheel_FR,0,0,0,0,0,0,0,1,0,Wheel hub axis; positive rotation about +Y
+Suspension_RL,Prismatic,BusBody,Carrier_RL,-3,1.1,0.5,0,0,0,0,0,1,Vertical travel about nominal pose; add spring/damper law later
+Spin_RL,Revolute,Carrier_RL,Wheel_RL,0,0,0,0,0,0,0,1,0,Wheel hub axis; positive rotation about +Y
+Suspension_RR,Prismatic,BusBody,Carrier_RR,-3,-1.1,0.5,0,0,0,0,0,1,Vertical travel about nominal pose; add spring/damper law later
+Spin_RR,Revolute,Carrier_RR,Wheel_RR,0,0,0,0,0,0,0,1,0,Wheel hub axis; positive rotation about +Y
